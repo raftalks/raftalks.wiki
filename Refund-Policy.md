@@ -1,0 +1,1 @@
+You may ask for a refund at any time for any funds that you have paid with a valid reason. To cancel an Engagement or request a refund, you must send me an email with details explaining your reasons. All refund processes will take place within working 10 days upon resolution.
